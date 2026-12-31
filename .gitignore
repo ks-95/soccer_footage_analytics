@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Video files & model weights (auto-downloaded by Ultralytics)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
